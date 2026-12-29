@@ -1,0 +1,42 @@
+﻿3D item models by Quaternius, Kenney and Kay Lousberg (KayKit).
+License: CC0 1.0 Universal.
+Source: https://github.com/Papyszoo/CC0-Public-Domain-Models
+Unused animation clips were removed.
+
+chicken.glb  quaternius-cubeworldkit/chicken
+ghost.glb  kenney-graveyard-kit/character_ghost
+penguin.glb  kenney-cube-pets/animal_penguin
+pig.glb  kenney-cube-pets/animal_pig
+bee.glb  quaternius-ultimateplatformer/bee
+dragon.glb  quaternius-animatedmonster/dragon
+octopus.glb  quaternius-cutemonsters/alien
+octo2.glb  quaternius-sushirestaurantkit/food_ingredient_octopus
+dog.glb  kenney-cube-pets/animal_dog
+slime.glb  quaternius-animatedmonster/slime
+bunny.glb  kenney-cube-pets/animal_bunny
+cat.glb  kenney-cube-pets/animal_cat
+bat.glb  quaternius-cutemonsters/bat
+chaser.glb  quaternius-cutemonsters/demon
+chick.glb  kenney-cube-pets/animal_chick
+mole.glb  kenney-cube-pets/animal_beaver
+tray.glb  kaykit-restaurant-bits/plate
+bucket.glb  kenney-survival-kit/bucket
+cloud.glb  kaykit-medieval-hexagon/cloud_small
+shield.glb  kaykit-character-pack-adventures/shield_badge_color
+lock.glb  kenney-platformer-kit/lock
+honey.glb  kenney-food-kit/honey
+present.glb  kenney-holiday-kit/present_a_cube
+doll.glb  kenney-holiday-kit/gingerbread_man
+potion.glb  kenney-mini-dungeon/potion
+trophy.glb  kenney-mini-arena/trophy
+mushroom.glb  quaternius-texturedfantasynature/mushroom
+bomb.glb  kenney-platformer-kit/bomb
+thunder.glb  quaternius-ultimateplatformer/thunder
+gem.glb  quaternius-ultimateplatformer/gem_blue
+star.glb  quaternius-ultimateplatformer/star
+n1.glb  quaternius-ultimateplatformer/numbers_1
+n2.glb  quaternius-ultimateplatformer/numbers_2
+n3.glb  quaternius-ultimateplatformer/numbers_3
+cannon.glb  quaternius-ultimateplatformer/cannon
+witch.glb  kaykit-character-pack-adventures/mage
+knight.glb  kaykit-character-pack-adventures/knight

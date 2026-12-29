@@ -1,0 +1,16 @@
+Character models: VRoid Studio sample models by pixiv Inc. / VRoid Project.
+License: CC0 1.0 (public domain dedication).
+Source: https://github.com/madjin/vrm-samples
+Terms: https://vroid.pixiv.help/hc/en-us/articles/4402614652569
+
+shibu.glb    Sendagaya_Shibu
+shino.glb    Sendagaya_Shino
+sakura.glb   Sakurada_Fumiriya
+vita.glb     Vita
+vivi.glb     Vivi
+victoria.glb Victoria_Rubin
+twin.glb     HairSample_Female
+hoodie.glb   HairSample_Male
+dark.glb     Darkness_Shibu
+
+The files were converted to compact glTF for this game.
